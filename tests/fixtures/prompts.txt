@@ -1,0 +1,186 @@
+1	No, use pnpm not npm.
+1	No, that's wrong. Use the staging database.
+1	I told you to use tabs, not spaces.
+1	I already said not to touch the config files.
+1	Stop using var, use const.
+1	You keep adding semicolons, we don't use them in this repo.
+1	Don't use lodash in this project, use native methods.
+1	That's not what I asked. I wanted the function renamed, not deleted.
+1	Wrong file. The handler lives in src/api/handlers.
+1	Never commit directly to main.
+1	Always run the linter before saying you're done.
+1	From now on use pytest, not unittest.
+1	Please stop adding comments to every line.
+1	No, no, no. Use the existing helper instead of writing a new one.
+1	You should have asked before deleting that folder.
+1	Why did you add a new dependency? We agreed not to.
+1	I said use TypeScript, not JavaScript.
+1	Nope, we use yarn here.
+1	That is incorrect, the port is 5433 not 5432.
+1	You always forget to update the changelog.
+1	Don't mock the database in these tests, we hit a real one.
+1	Stop. Don't run migrations on prod.
+1	Not like that. Use async/await rather than .then chains.
+1	Next time check the .env.example first.
+1	Remember to never print secrets in logs.
+1	You're still using the old API client. Switch to the v2 one.
+1	Please don't reformat files you aren't changing.
+1	Wrong approach. Keep the logic in the service layer, not the controller.
+1	No - in this repo we use snake_case for Python names.
+1	I asked you not to create new files, edit the existing one.
+1	Again with the console.log! Use the logger.
+1	That's not right, the tests live in tests/ not __tests__/.
+1	Don't ever use rm -rf without asking me first.
+1	Going forward, write commit messages in imperative mood.
+1	You never run the type checker. Please run it every time.
+1	No. Use the repository pattern we already have.
+1	Why are you using requests? We use httpx everywhere.
+1	I told you twice already: no emojis in code or commits.
+1	Stop touching package-lock.json.
+1	Incorrect. The function should return None, not raise.
+1	Please always use absolute imports in this project.
+1	No, don't add type: ignore, fix the types.
+1	You keep running the whole test suite. Run only the affected tests.
+1	That was the wrong branch. We work on develop, never on main.
+1	Don't use print for debugging, use the logging module.
+1	Instead of inline styles, use the tailwind classes.
+1	I said no new abstractions. Keep it simple.
+1	Stop adding try/except around everything.
+1	Wrong. Use the staging bucket, not the production one.
+1	No, you should use the shared Button component.
+1	Every time you edit a model, make a migration too.
+1	Don't forget: always update the README when you add a flag.
+1	You made the same mistake again, the date format is ISO 8601.
+1	No, not that library. I told you we don't use moment.
+1	Stop asking me for confirmation on every small edit.
+1	That's not what I meant. Revert that and only change the tests.
+1	In this repo, never use default exports.
+1	Never use sudo in scripts. I keep telling you.
+1	Wrong again. Tabs for Makefiles, spaces everywhere else.
+1	Use the existing config loader instead of reading env vars directly.
+1	No, use uv not pip here.
+1	You shouldn't have changed the public API. Keep it backwards compatible.
+1	Please stop summarizing what you did at the end of every reply.
+1	I don't want docstrings on private functions, remove them and stop adding them.
+1	Not again. Don't import from internal modules of other packages.
+1	That is wrong: we deploy from the release branch.
+1	Always use parameterized queries. Never format SQL strings.
+1	No, keep the old tests. Don't delete tests to make things pass.
+1	Stop guessing. Read the file before editing it.
+1	You are not supposed to push. Never push without my say-so.
+1	Hold on, that's the wrong directory. The service is in services/billing.
+1	From now on answer in short sentences.
+1	Dont use classes here, plain functions are fine, I told you that.
+1	I said use the dev API key from the vault, not hardcode it.
+1	Why do you keep creating helper files? Put it in utils.ts.
+1	Wrong command. Use make test, not npm test.
+1	Stop using the deprecated API. We moved to the new one months ago.
+1	No no, keep the line length at 100, not 80.
+1	This is the third time: don't leave TODO comments in code.
+1	You should never modify generated files. Change the template instead.
+1	Don't add logging to the hot path, I told you it's performance critical.
+1	No. The tests must not call the network. Use fixtures.
+1	That's not how we name branches. Use the feature/ prefix.
+1	Please remember: no force pushes on shared branches, you did it again.
+1	Instead of copying the function, import it, like I said before.
+1	Wrong. Rust edition is 2021, don't bump it.
+1	I told you to leave the vendor folder alone.
+1	Stop reformatting my code with prettier, the repo uses biome.
+1	You forgot again to run the formatter.
+1	No, always ask before installing a new package.
+1	Do not use the ORM for reporting queries, we use raw SQL views. I've told you before.
+1	That's not the right way. Use dependency injection here.
+1	Always write the test first in this repo.
+1	Don't use f-strings in logging calls, how many times do I have to say it.
+1	No, we say workspace not project in the UI copy.
+1	I've told you before: keep functions under 40 lines.
+1	Quit changing the indentation of the whole file.
+1	Wrong style: use early returns, not nested ifs.
+1	No. We never log user emails.
+0	Add a retry to the upload function.
+0	Can you explain what this regex does?
+0	Please write unit tests for the parser.
+0	Thanks, that looks good.
+0	No problem, take your time.
+0	What's the difference between a mutex and a semaphore?
+0	Create a new endpoint for deleting users.
+0	Refactor the auth module to use the new session store.
+0	Run the tests and tell me what fails.
+0	Great, now commit this change.
+0	How do I configure eslint for TypeScript?
+0	Fix the bug in the checkout total calculation.
+0	Show me the git log for the last week.
+0	I need a script that renames all .jpeg files to .jpg.
+0	Why is this test failing? Here is the output:\nFAIL tests/cart.test.ts\n  Expected 3\n  Received 2
+0	Summarize the README in three bullet points.
+0	Let's plan the migration to Postgres 16.
+0	Don't worry about the docs for now, just get the feature working.
+0	For this task, don't touch the tests folder.
+0	Can you add a dark mode toggle?
+0	What does the error ECONNREFUSED mean?
+0	Please review my pull request description.
+0	Write a SQL query that returns the top 10 customers.
+0	Looks great. One small thing: can you rename foo to userCount?
+0	Is it safe to delete the cache folder?
+0	I'm going to lunch, continue with the next step.
+0	Update the dependency versions in package.json.
+0	Let's use pnpm for the new package.
+0	Never mind, I'll do it myself.
+0	No worries, we can fix it later.
+0	Install the dependencies and start the dev server.
+0	Explain how the retry logic works here.
+0	Traceback (most recent call last):\n  File "app.py", line 3, in <module>\n    import foo\nModuleNotFoundError: No module named 'foo'\nwhy does this fail?
+0	Here's the log:\n2026-12-01 10:22:11 ERROR don't use deprecated flag\n2026-12-01 10:22:12 WARN stop using legacy mode\nCan you find the cause?
+0	```js\n// don't use var, stop using it\nvar x = 1;\n```\nConvert this to TypeScript.
+0	Implement the function below:\n```python\ndef add(a, b):\n    # you should never mutate inputs, I told you\n    pass\n```
+0	Add a README section describing the install steps.
+0	Which database should we pick for this project?
+0	Please generate a changelog entry for this release.
+0	Rename the variable data to payload in this file only.
+0	Can you stop the dev server?
+0	Stop the container and restart it with the new image.
+0	I always forget how rebase works, can you remind me?
+0	Run the formatter on src/.
+0	What's wrong with this query? SELECT * FROM users WHERE id = ;
+0	Did you run the linter?
+0	Are there any places where we never close the connection?
+0	Don't forget to add the new route to the router, please.
+0	I'd like to use Redis for the cache layer.
+0	Make the button blue.
+0	The build is broken on CI, can you take a look?
+0	Write a test that checks the function never returns null.
+0	Add validation so the age can never be negative.
+0	The server shouldn't crash when the file is missing. Make it handle that.
+0	Can you list all TODO comments in the repo?
+0	Wrong number of arguments error on line 12, how do I fix it?
+0	Thanks! Now do the same for the other two services.
+0	Compare these two approaches and tell me which is better.
+0	Please don't spend too much time on this, a rough draft is fine.
+0	That was fast, nice work.
+0	Yes, go ahead and merge it.
+0	No, I haven't tried that yet.
+0	No, I don't think so.
+0	no idea what that error means, can you check?
+0	Add a --verbose flag and don't change the default output.
+0	Instead of a for loop, can you show me a list comprehension version?
+0	Use a dictionary here.
+0	Let's use tabs for this file.
+0	I told Sam about the release yesterday.
+0	Why did the deploy fail yesterday?
+0	You're right, let's go with that approach.
+0	Are you sure about that? Double check the math.
+0	What time zone does the server use?
+0	Remove the unused imports.
+0	Never mind the tests for now.
+0	Delete the old branch and open a new PR.
+0	The previous developer never wrote docs. Can you generate them?
+0	The README says: don't use npm, use pnpm. Can you check whether our CI follows it?
+0	Stop here for today, let's continue tomorrow.
+0	I need you to stop the migration if it takes over 5 minutes.
+0	This function is wrong for negative numbers; fix it.
+0	Check why the test you wrote yesterday keeps failing.
+0	Document the rule never push to main in CONTRIBUTING.md.
+0	Explain why we should never use eval in production code.
+0	Error: Cannot find module 'x'\n    at Function.Module._resolveFilename (node:internal/modules/cjs/loader:1039:15)\n    at Function.Module._load (node:internal/modules/cjs/loader:885:27)\nHelp me fix this.
+0	$ npm test\n> jest\nFAIL src/a.test.ts\n  ● never resolves\nCan you fix it?
+0	Do not change the database schema in this PR.
